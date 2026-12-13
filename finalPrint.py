@@ -7,6 +7,11 @@ from listcreation import x
 for i in x: 
     print(f'Current Number is : {i}')
 
+print("New Line")
+print("Second Line")
+
+
+
 
 
 
